@@ -1,0 +1,40 @@
+img {
+    width: 400px;
+	display: block;
+    margin: 0 auto;
+    margin-top: 200px;
+}
+
+form {
+    text-align: center;
+}
+
+#searchbar {
+    width: 600px;
+    border-radius: 25px;
+    border-width: 1px;
+}
+
+input {
+    font-size: 18px;
+    font-family: sans-serif;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 15px;
+}
+
+#myimage {
+    text-align: right;
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    padding: 8px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
